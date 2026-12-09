@@ -1,0 +1,44 @@
+﻿order,english_label,field,group,type,unit,transform
+1,Sex,性别,临床及基线实验室,categorical,categorical,原值（分类，折内编码）
+2,Age,初治年龄,临床及基线实验室,continuous,years,原连续值
+3,ECOG performance status,ECOG PS,临床及基线实验室,categorical,categorical,原值（分类，折内编码）
+4,BMI,BMI,临床及基线实验室,continuous,kg/m²,原连续值
+5,Cirrhosis,肝硬化，是1/否0,临床及基线实验室,categorical,categorical,原值（分类，折内编码）
+6,HBV,HBV,临床及基线实验室,categorical,categorical,原值（分类，折内编码）
+7,Anti-HBe,Anti-HBeAg,临床及基线实验室,categorical,categorical,阳性/阴性，缺失保留
+8,Anti-HBc,Anti-HBcAg,临床及基线实验室,categorical,categorical,阳性/阴性，缺失保留
+9,CA19-9,修_基线CA199,临床及基线实验室,continuous,U/mL,log1p
+10,CEA,基线CEA（ng/ml，以5.0为界）,临床及基线实验室,continuous,ng/mL,log1p
+11,Total bilirubin,TBIL(µmol/L，21.0为界),临床及基线实验室,continuous,µmol/L,log1p
+12,Direct bilirubin,DBIL(µmol/L，4.0为界),临床及基线实验室,continuous,µmol/L,log1p
+13,ALT,ALT（> 40U/L）,临床及基线实验室,continuous,U/L,log1p
+14,AST,AST（> 40U/L）,临床及基线实验室,continuous,U/L,log1p
+15,Albumin,ALB（< 35 g/L）,临床及基线实验室,continuous,g/L,原连续值
+16,Clinical stage,临床分期1，2，3，4,临床及基线实验室,categorical,categorical,原值（分类，折内编码）
+17,CRP,基线CRP(mg/L)_修centerAandClini,临床及基线实验室,continuous,mg/L,log1p
+18,ICI class,用药_ICI类别,治疗类别,categorical,categorical,PD-1 / PD-L1
+19,Chemotherapy backbone,用药_化疗骨架,治疗类别,categorical,categorical,GC/SOX/GEMOX/CAPOX/无化疗/其他化疗
+20,Targeted agent class,用药_靶向类别,治疗类别,categorical,categorical,无靶向/抗VEGF抗体/小分子靶向
+21,Maximum tumor diameter,最大径-初始CM,CT肿瘤负荷/语义,continuous,cm,原连续值
+22,Suspected nodal metastasis,影像可疑淋巴结转移-初始-是1/否0,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+23,Extrahepatic target organ,靶病灶肝外器官,CT肿瘤负荷/语义,categorical,categorical,基线靶病灶含 肺/肾上腺/腹膜/骨/胸膜
+24,Sum of target diameters,基线靶病灶总和,CT肿瘤负荷/语义,continuous,cm,原连续值
+25,Tumor number,肿瘤数量,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+26,Satellite nodules,卫星结节,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+27,Portal vein tumor thrombus,影像门脉瘤栓,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+28,Major vascular invasion,影像大血管侵犯,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+29,Tumor location,肿瘤位置(最大病灶),CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+30,Subcapsular location,肝包膜下,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+31,Regular shape,形态规则,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+32,Well-defined margin,边界清,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+33,Peritumoral bile duct dilatation,瘤周胆管扩张,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+34,Capsular retraction,肝包膜皱缩,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+35,Arterial enhancement,动脉期强化,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+36,Peritumoral arterial enhancement,动脉期瘤周强化,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+37,Overall enhancement pattern,整体强化模式,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+38,Internal vessels,内部血管,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+39,Internal necrosis,内部坏死,CT肿瘤负荷/语义,categorical,categorical,原值（分类，折内编码）
+40,CA19-9 change,CA199_变化率,疗后变化/早期PR,continuous,%,sign(x)·log1p(|x|)
+41,CEA change,CEA_变化率,疗后变化/早期PR,continuous,%,sign(x)·log1p(|x|)
+42,CRP change,CRP_变化率,疗后变化/早期PR,continuous,%,sign(x)·log1p(|x|)
+43,Early partial response,早期RECIST 1.1-PR1,疗后变化/早期PR,categorical,categorical,首次复查（约2周期）RECIST=PR 记 1
